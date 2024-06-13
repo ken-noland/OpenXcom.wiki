@@ -7,7 +7,7 @@ Ensure you have the following installed:
 - SDL libraries: SDL1.2, SDL_mixer1.2, SDL_gfx1.2, SDL_image1.2
 (SDL libraries are available from here)
 
-Clone the Repository
+### Clone the Repository
 
 ```sh
 git clone https://github.com/ken-noland/OpenXcom.git
@@ -31,7 +31,7 @@ Compile the project with:
 ```sh
 cmake --build .
 ```
-Running the Game
+### Running the Game
 
 After building, the executable will be in the build directory. You can run the game directly from there:
 
@@ -39,7 +39,7 @@ After building, the executable will be in the build directory. You can run the g
 ./OpenXcom
 ```
 
-Additional Configuration
+### Additional Configuration
 
 Make sure to place the necessary game data files in the correct directories as outlined in the repository's documentation.
 Notes
