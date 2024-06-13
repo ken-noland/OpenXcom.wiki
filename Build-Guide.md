@@ -5,6 +5,7 @@ Ensure you have the following installed:
 - CMake (version 3.12 or higher)
 - C++ Compiler (GCC, Clang, MSVC, etc.)
 - SDL libraries: SDL1.2, SDL_mixer1.2, SDL_gfx1.2, SDL_image1.2
+
 (SDL libraries are available from here)
 
 ### Clone the Repository
