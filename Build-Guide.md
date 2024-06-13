@@ -44,7 +44,7 @@ After building, the executable will be in the build directory. You can run the g
 Make sure to place the necessary game data files in the correct directories as outlined in the repository's documentation.
 Notes
 
-    For Windows, ensure your environment variables are set correctly for the SDL libraries.
-    Consult the repository's README and other documentation for further details on dependencies and configuration options.
+ * For Windows, ensure your environment variables are set correctly for the SDL libraries.
+ * Consult the repository's README and other documentation for further details on dependencies and configuration options.
 
-For more detailed information, visit the OpenXcom repository.
+For more detailed information, visit the [OpenXcom Lua repository](https://github.com/ken-noland/OpenXcom).
