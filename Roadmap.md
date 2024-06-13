@@ -29,3 +29,4 @@ It's worth noting that for version 0.1, we are missing several key things that w
 * Ability to intercept and modify rules
 * Complete rewrite of the graphics in order to rip out SDL1.2 completely from the project.
     * Native Android support
+* Nightly builds and release tags
