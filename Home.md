@@ -4,7 +4,7 @@ It's been a long time coming, but at long last there is a version of OpenXcom wh
 
 This version of OpenXcom enables Lua to allow a modder to influence in-game objects in real time. The main goal is to enable new experiences through the classic interface we all know and love. We have a [roadmap](https://github.com/ken-noland/OpenXcom/wiki/Roadmap) of sorts, which details what we aim to achieve, but contributions are always welcome. We do have plans for nightly builds and release tags, but this project is too early and we currently do not have any public releases. No official builds exist... yet.
 
-Before you begin, it would be worth cloning and building the project yourself. Please check out our handy build guide for more information on that.
+Before you begin, it would be worth cloning and building the project yourself. Please check out our handy [build guide](https://github.com/ken-noland/OpenXcom/wiki/Build-Guide) for more information on that.
 
 There's a quick start guide for modders, which should get you up and running fairly quickly. 
 
