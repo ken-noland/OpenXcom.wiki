@@ -1,3 +1,5 @@
+> **_NOTE:_** If you've worked with other forks of OpenXcom, then it is worth noting that previous support for Visual Studio Project files, Makefiles, and other build systems has been discontinued in favor of a unified CMake build system. This is necessary because CMake now grabs the necessary dependencies from their source repositories rather than bundling them in a binary zip file, with the exception of SDL, because, well, SDL hasn't been ripped out yet. See our plans in the roadmap for when that change is expected to come.
+
 ### Prerequisites
 
 Ensure you have the following installed:
