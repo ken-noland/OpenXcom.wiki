@@ -1,4 +1,4 @@
-Version 0.1
+## Version 0.1
 
 *  Unified Lua API
 *  C++ side
@@ -10,6 +10,22 @@ Version 0.1
     *  ~Ability to bind function getters and setters as table properties in Lua~
     *  Ability to bind plain old data to table properties in Lua
 
+For the "Unified Lua", we want to be able to access and modify the game contents itself. At the moment, we are focusing on a table structure like this:
 
+ *  game
+    *  bases
+        *  soldiers
+        *  crafts
+        *  stores
+    *  regions
+    *  countries
+ * ui
 
+It's worth noting that for version 0.1, we are missing several key things that we currently have not investigated enough to really have a solid plan for. Things like battlescape access and modification, rules editing, and many more are things we want to do.
 
+## Version 0.2
+
+* Expansion of the Lua API to wrap things like geoscape, battlescape and more
+* Ability to intercept and modify rules
+* Complete rewrite of the graphics in order to rip out SDL1.2 completely from the project.
+    * Native Android support
